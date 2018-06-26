@@ -1,5 +1,3 @@
-# Web Slinger
-
 Spiders shoot webbing at you - slinging webs from a distance, or when they hit you in melee!
 
 Be careful!  This makes spiders more difficult foes, since you get stuck in the webbing.
