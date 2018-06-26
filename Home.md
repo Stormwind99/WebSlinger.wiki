@@ -13,7 +13,7 @@ Be careful!  This makes spiders more difficult foes, since you get stuck in the 
 
 2. Can I sling webs myself?
 
-In Creative mode or with console cheat commands, create webslinger:webbing items and throw them like snowballs.
+   * In Creative mode or with console cheat commands, create webslinger:webbing items and throw them like snowballs.
 
 ## Credits
 
